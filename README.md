@@ -1,4 +1,4 @@
-## AWS S3 Educational CLI (Python)
+## Python S3 CLI Lab
 
 This small project is designed for students who are **new to AWS**.  
 It shows, step by step, how to:
@@ -172,7 +172,8 @@ Again: **Never commit these values into any file** that goes to GitHub.
 Clone or download this project from GitHub, then:
 
 ```bash
-cd "s3 basic"
+git clone https://github.com/bogdusc282/python-s3-cli-lab.git
+cd python-s3-cli-lab
 python -m venv .venv
 source .venv/bin/activate  # On Windows use: .venv\Scripts\activate
 pip install --upgrade pip

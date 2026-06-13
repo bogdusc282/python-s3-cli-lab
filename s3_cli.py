@@ -130,7 +130,7 @@ def delete_bucket(bucket_name: str, force: bool = False) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Educational CLI for basic AWS S3 operations."
+        description="Python S3 CLI Lab — basic AWS S3 operations for students."
     )
 
     subparsers = parser.add_subparsers(dest="command", required=True)
