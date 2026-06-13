@@ -177,6 +177,28 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+**Linux:** If the shell says `python` was not found, use `python3` instead (for example `python3 -m venv .venv` and `python3 s3_cli.py -h`). On Debian/Ubuntu you can also install `python-is-python3` so `python` works. After activating the virtual environment, `pip` and the `python` inside `.venv` are usually correct either way.
+
+**Debian / Ubuntu (venv failed or `ensurepip is not available`):** Install the venv package for your Python version, then recreate the environment:
+
+```bash
+sudo apt update
+sudo apt install python3-venv
+# If apt suggests a specific version (e.g. python3.12-venv), install that name instead.
+```
+
+If a previous `python3 -m venv .venv` failed, remove the broken folder and try again:
+
+```bash
+rm -rf .venv
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Do **not** use `pip install` on the system Python without a venv on recent Debian/Ubuntu; you may see `externally-managed-environment` (PEP 668). A working `.venv` avoids that.
+
 You should now have all Python dependencies installed, including `boto3`.
 
 ---

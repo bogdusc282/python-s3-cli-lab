@@ -111,7 +111,7 @@ def delete_file(bucket_name: str, key: str) -> None:
 def delete_bucket(bucket_name: str, force: bool = False) -> None:
     s3 = get_s3_client()
 
-    try:
+    try: 
         if force:
             # Delete all objects in the bucket first
             response = s3.list_objects_v2(Bucket=bucket_name)
