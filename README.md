@@ -11,6 +11,8 @@ It shows, step by step, how to:
 
 All actions are done from a **Python command-line script** using the official AWS SDK (`boto3`).
 
+> This is an independent educational project. It is not affiliated with, endorsed by, or sponsored by Amazon Web Services (AWS).
+
 ---
 
 ## 1. Prerequisites
